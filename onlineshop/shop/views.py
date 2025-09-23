@@ -177,7 +177,7 @@ def cart(request):
             send_mail(
                 'Подтверждение вашего заказа',
                 order_details,
-                'dididi2037@mail.ru',
+                'sevrukovadasa1@gmail.com',
                 [user_email, fixed_recipient],
                 fail_silently=False,
             )

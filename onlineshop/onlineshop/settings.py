@@ -15,16 +15,15 @@ import os
 
 
 EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
-EMAIL_HOST = 'smtp.mail.ru'  
-EMAIL_PORT = 2525
+EMAIL_HOST = 'smtp.gmail.com'  
+EMAIL_PORT = 587
 EMAIL_USE_TLS = True
 EMAIL_USE_SSL = False
-EMAIL_HOST_USER = 'dididi2037@mail.ru'
-#yandex#EMAIL_HOST_PASSWORD = 'pxhqzdufnalyvdkf'  
-DEFAULT_FROM_EMAIL = 'dididi2037@mail.ru'  
-EMAIL_HOST_PASSWORD = 'CyyeFehkZN44Wp3bRvMD'
+EMAIL_HOST_USER = 'sevrukovadasa1@gmail.com'
+DEFAULT_FROM_EMAIL = 'sevrukovadasa1@gmail.com'
+EMAIL_HOST_PASSWORD = 'ozem ypbh fzoa fuzt'
 
-
+# gmyv ebny cljh uelb
 
 
 

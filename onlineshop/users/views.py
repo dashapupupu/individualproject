@@ -125,7 +125,7 @@ def request_password_reset(request):
                 send_mail(
                     'Код для восстановления пароля',
                     f'Ваш код для восстановления пароля: {code}',
-                    'dididi2037@mail.ru',
+                    'sevrukovadasa1@gmail.com',
                     [email],
                     fail_silently=False,
                 )

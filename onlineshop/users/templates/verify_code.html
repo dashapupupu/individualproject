@@ -6,6 +6,18 @@
 <div class="code-confirmation-body">
     <div class="code-confirmation-container">
         <h2 class="code-confirmation-title">Подтверждение кода</h2>
+        
+        <!-- Добавьте этот блок для сообщений -->
+        {% if messages %}
+        <div class="messages">
+            {% for message in messages %}
+            <div class="alert alert-{{ message.tags }}">
+                {{ message }}
+            </div>
+            {% endfor %}
+        </div>
+        {% endif %}
+        
         <form method="POST" class="code-confirmation-form">
             {% csrf_token %}
             <label for="code" class="code-confirmation-label">Введите код, отправленный на ваш email:</label>
